@@ -1,0 +1,12 @@
+Welcome to the control-motor wiki!
+first we will download the sketch and install in Arduino:"guide install libraries":https://www.arduino.cc/en/Guide/Libraries
+use zip file.
+after do this we will learn you how use the library.
+1-in the first line we will use the library.
+2-in the second line in example we will write name library, your variable and your motor pins connect by arduino
+!http://3.bp.blogspot.com/-4D8nPOiuSAs/Umix-pBuczI/AAAAAAAACls/QRt6IMZp5K4/s1600/Connection.png(circut)!
+we don't use bluetooth.
+3-we will don't write in void begin because i custom in library.
+4-we will write("RIGHT()", go RIGHT(speed), "LEFT()", go Left(speed), "BACKWORD()", go back(speed), "STOP()", Stop, "FORWARD(speed)", go Before(speed))
+
+this library Easy to use motors with arduino and shorten the user code
